@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnFlow — Online Learning Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,800;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="logo" onclick="showPage('home')">Learn<span>Flow</span></div>
+      <ul class="nav-links">
+        <li><a href="#" onclick="showPage('home')" data-page="home" class="active">Home</a></li>
+        <li><a href="#" onclick="showPage('courses')" data-page="courses">Courses</a></li>
+        <li><a href="#" onclick="showPage('dashboard')" data-page="dashboard">Dashboard</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-ghost" onclick="showPage('dashboard')">Sign In</button>
+        <button class="btn-primary" onclick="showPage('courses')">Get Started</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════ HOME PAGE ═══════════════════════════════════ -->
+  <div id="page-home" class="page active">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-content">
+        <div class="hero-badge">✦ 50,000+ Learners Worldwide</div>
+        <h1 class="hero-title">
+          Master skills<br />
+          <em>that matter</em><br />
+          today.
+        </h1>
+        <p class="hero-sub">
+          Expert-led courses in tech, design, and business. Learn at your pace,
+          land your dream role.
+        </p>
+        <div class="hero-cta">
+          <button class="btn-primary large" onclick="showPage('courses')">Explore Courses</button>
+          <button class="btn-outline large" onclick="showPage('dashboard')">View Dashboard</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">240+</span><span class="stat-label">Courses</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Avg Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card card-main floating">
+          <div class="card-head">
+            <div class="card-icon">🎨</div>
+            <div>
+              <div class="card-course-title">UI/UX Mastery</div>
+              <div class="card-instructor">Sarah Chen</div>
+            </div>
+            <div class="card-badge">Popular</div>
+          </div>
+          <div class="progress-label"><span>Progress</span><span>68%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:68%"></div></div>
+          <div class="card-meta">
+            <span>🕐 12h left</span>
+            <span>📚 24 lessons</span>
+          </div>
+        </div>
+        <div class="hero-card card-mini floating-slow" style="top:55%;left:-40px;">
+          <div class="mini-icon">💡</div>
+          <div>
+            <div class="mini-title">New lesson unlocked!</div>
+            <div class="mini-sub">Prototyping with Figma</div>
+          </div>
+        </div>
+        <div class="hero-card card-mini floating-medium" style="top:10%;right:-30px;">
+          <div class="mini-icon">🏆</div>
+          <div>
+            <div class="mini-title">Certificate Earned</div>
+            <div class="mini-sub">Web Development Pro</div>
+          </div>
+        </div>
+        <div class="avatar-stack">
+          <div class="av av1"></div>
+          <div class="av av2"></div>
+          <div class="av av3"></div>
+          <div class="av av4"></div>
+          <div class="av-count">+2.4k studying now</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUSTED BY -->
+    <section class="trusted">
+      <p class="trusted-label">Trusted by professionals from</p>
+      <div class="trusted-logos">
+        <span>Google</span><span>Microsoft</span><span>Spotify</span>
+        <span>Airbnb</span><span>Netflix</span><span>Figma</span>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section categories-section">
+      <div class="section-header">
+        <div class="section-tag">Browse by category</div>
+        <h2 class="section-title">What will you<br /><em>learn next?</em></h2>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card" onclick="showPage('courses')">
+          <div class="cat-emoji">💻</div>
+          <div class="cat-name">Web Development</div>
+          <div class="cat-count">48 courses</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card accent" onclick="showPage('courses')">
+          <div class="cat-emoji">🎨</div>
+          <div class="cat-name">UI/UX Design</div>
+          <div class="cat-count">36 courses</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card" onclick="showPage('courses')">
+          <div class="cat-emoji">📊</div>
+          <div class="cat-name">Data Science</div>
+          <div class="cat-count">52 courses</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card" onclick="showPage('courses')">
+          <div class="cat-emoji">🤖</div>
+          <div class="cat-name">AI & Machine Learning</div>
+          <div class="cat-count">29 courses</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card" onclick="showPage('courses')">
+          <div class="cat-emoji">📈</div>
+          <div class="cat-name">Digital Marketing</div>
+          <div class="cat-count">41 courses</div>
+          <div class="cat-arrow">→</div>
+        </div>
+        <div class="cat-card dark" onclick="showPage('courses')">
+          <div class="cat-emoji">🚀</div>
+          <div class="cat-name">Explore All</div>
+          <div class="cat-count">240+ courses</div>
+          <div class="cat-arrow">→</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COURSES -->
+    <section class="section featured-section">
+      <div class="section-header">
+        <div class="section-tag">Top picks</div>
+        <h2 class="section-title">Featured<br /><em>Courses</em></h2>
+        <button class="btn-ghost" onclick="showPage('courses')">View all →</button>
+      </div>
+      <div class="courses-grid">
+
+        <div class="course-card" onclick="showPage('detail')">
+          <div class="course-thumb thumb-1">
+            <div class="course-tag">Bestseller</div>
+          </div>
+          <div class="course-body">
+            <div class="course-cat">UI/UX Design</div>
+            <h3 class="course-name">Complete UI/UX Design Bootcamp</h3>
+            <p class="course-desc">Figma to production — learn the full design pipeline used by top teams.</p>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>4.9 (2.1k)</span></div>
+              <div class="course-price">₹1,499</div>
+            </div>
+            <div class="course-instructor-row">
+              <div class="inst-avatar inst-1"></div>
+              <span>Sarah Chen · 12 hrs · 24 lessons</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" onclick="showPage('detail')">
+          <div class="course-thumb thumb-2">
+            <div class="course-tag tag-new">New</div>
+          </div>
+          <div class="course-body">
+            <div class="course-cat">Web Development</div>
+            <h3 class="course-name">Full-Stack React & Node.js</h3>
+            <p class="course-desc">Build scalable web apps with React 18, Node, MongoDB, and Tailwind.</p>
+            <div class="course-footer">
+              <div class="course-rating">★★★★★ <span>4.8 (3.4k)</span></div>
+              <div class="course-price">₹1,999</div>
+            </div>
+            <div class="course-instructor-row">
+              <div class="inst-avatar inst-2"></div>
+              <span>Arjun Mehta · 28 hrs · 56 lessons</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card" onclick="showPage('detail')">
+          <div class="course-thumb thumb-3">
+            <div class="course-tag tag-free">Free</div>
+          </div>
+          <div class="course-body">
+            <div class="course-cat">Data Science</div>
+            <h3 class="course-name">Python for Data Science</h3>
+            <p class="course-desc">From zero to data hero — pandas, matplotlib, and scikit-learn.</p>
+            <div class="course-footer">
+              <div class="course-rating">★★★★☆ <span>4.7 (5.2k)</span></div>
+              <div class="course-price free">Free</div>
+            </div>
+            <div class="course-instructor-row">
+              <div class="inst-avatar inst-3"></div>
+              <span>Priya Nair · 18 hrs · 38 lessons</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="section testimonial-section">
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p class="quote-text">LearnFlow transformed my career. I went from zero coding knowledge to landing a frontend developer role in just 6 months. The courses are genuinely world-class.</p>
+        <div class="quote-author">
+          <div class="qa-avatar"></div>
+          <div>
+            <div class="qa-name">Riya Sharma</div>
+            <div class="qa-role">Frontend Developer @ Zomato</div>
+          </div>
+          <div class="quote-stars">★★★★★</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="section cta-banner">
+      <div class="cta-inner">
+        <h2>Start learning for free<br /><em>today.</em></h2>
+        <p>Join 50,000+ learners. No credit card required.</p>
+        <button class="btn-primary large" onclick="showPage('courses')">Browse Courses</button>
+      </div>
+      <div class="cta-deco"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo">Learn<span>Flow</span></div>
+        <div class="footer-links">
+          <a href="#">About</a><a href="#">Courses</a><a href="#">Instructors</a>
+          <a href="#">Blog</a><a href="#">Contact</a>
+        </div>
+        <div class="footer-copy">© 2025 LearnFlow. All rights reserved.</div>
+      </div>
+    </footer>
+  </div><!-- end page-home -->
+
+
+  <!-- ═══════════════════════════════ COURSES PAGE ═══════════════════════════════ -->
+  <div id="page-courses" class="page">
+    <div class="page-hero-sm">
+      <h1>Explore <em>Courses</em></h1>
+      <p>240+ expert-led courses. Learn anything, anywhere.</p>
+    </div>
+
+    <div class="courses-layout">
+      <!-- SIDEBAR FILTER -->
+      <aside class="sidebar">
+        <h3 class="sidebar-title">Filter</h3>
+
+        <div class="filter-group">
+          <div class="filter-label">Category</div>
+          <label class="filter-check"><input type="checkbox" checked /> All Categories</label>
+          <label class="filter-check"><input type="checkbox" /> Web Development</label>
+          <label class="filter-check"><input type="checkbox" /> UI/UX Design</label>
+          <label class="filter-check"><input type="checkbox" /> Data Science</label>
+          <label class="filter-check"><input type="checkbox" /> AI & ML</label>
+          <label class="filter-check"><input type="checkbox" /> Digital Marketing</label>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">Level</div>
+          <label class="filter-check"><input type="checkbox" checked /> All Levels</label>
+          <label class="filter-check"><input type="checkbox" /> Beginner</label>
+          <label class="filter-check"><input type="checkbox" /> Intermediate</label>
+          <label class="filter-check"><input type="checkbox" /> Advanced</label>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">Price</div>
+          <label class="filter-check"><input type="checkbox" /> Free</label>
+          <label class="filter-check"><input type="checkbox" checked /> Paid</label>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label">Rating</div>
+          <label class="filter-check"><input type="radio" name="rating" /> 4.5★ & above</label>
+          <label class="filter-check"><input type="radio" name="rating" checked /> 4★ & above</label>
+          <label class="filter-check"><input type="radio" name="rating" /> Any</label>
+        </div>
+
+        <button class="btn-primary w-full" style="margin-top:1rem;">Apply Filters</button>
+      </aside>
+
+      <!-- COURSE GRID -->
+      <main class="courses-main">
+        <div class="courses-toolbar">
+          <div class="result-count">Showing <strong>24 courses</strong></div>
+          <div class="sort-row">
+            <span>Sort by:</span>
+            <select class="sort-select">
+              <option>Most Popular</option>
+              <option>Newest</option>
+              <option>Price: Low–High</option>
+              <option>Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="courses-grid-full">
+          <!-- Row 1 -->
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-1"><div class="course-tag">Bestseller</div></div><div class="course-body"><div class="course-cat">UI/UX Design</div><h3 class="course-name">Complete UI/UX Design Bootcamp</h3><div class="course-footer"><div class="course-rating">★★★★★ <span>4.9</span></div><div class="course-price">₹1,499</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-2"><div class="course-tag tag-new">New</div></div><div class="course-body"><div class="course-cat">Web Dev</div><h3 class="course-name">Full-Stack React & Node.js</h3><div class="course-footer"><div class="course-rating">★★★★★ <span>4.8</span></div><div class="course-price">₹1,999</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-3"><div class="course-tag tag-free">Free</div></div><div class="course-body"><div class="course-cat">Data Science</div><h3 class="course-name">Python for Data Science</h3><div class="course-footer"><div class="course-rating">★★★★☆ <span>4.7</span></div><div class="course-price free">Free</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-4"></div><div class="course-body"><div class="course-cat">AI & ML</div><h3 class="course-name">Deep Learning with TensorFlow</h3><div class="course-footer"><div class="course-rating">★★★★★ <span>4.9</span></div><div class="course-price">₹2,499</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-5"></div><div class="course-body"><div class="course-cat">Digital Marketing</div><h3 class="course-name">SEO & Content Strategy</h3><div class="course-footer"><div class="course-rating">★★★★☆ <span>4.6</span></div><div class="course-price">₹899</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-6"></div><div class="course-body"><div class="course-cat">Web Dev</div><h3 class="course-name">Advanced CSS & Animations</h3><div class="course-footer"><div class="course-rating">★★★★★ <span>4.8</span></div><div class="course-price">₹1,299</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-1" style="filter:hue-rotate(120deg)"></div><div class="course-body"><div class="course-cat">Data Science</div><h3 class="course-name">SQL for Analysts</h3><div class="course-footer"><div class="course-rating">★★★★☆ <span>4.5</span></div><div class="course-price free">Free</div></div></div></div>
+
+          <div class="course-card" onclick="showPage('detail')"><div class="course-thumb thumb-3" style="filter:hue-rotate(200deg)"></div><div class="course-body"><div class="course-cat">AI & ML</div><h3 class="course-name">Prompt Engineering Masterclass</h3><div class="course-footer"><div class="course-rating">★★★★★ <span>5.0</span></div><div class="course-price">₹1,799</div></div></div></div>
+        </div>
+
+        <div class="pagination">
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">→</button>
+        </div>
+      </main>
+    </div>
+  </div><!-- end page-courses -->
+
+
+  <!-- ═══════════════════════════════ COURSE DETAIL ═══════════════════════════════ -->
+  <div id="page-detail" class="page">
+    <div class="detail-hero">
+      <div class="detail-hero-content">
+        <div class="breadcrumb"><span onclick="showPage('courses')">Courses</span> / UI/UX Design</div>
+        <div class="detail-tags">
+          <span class="dtag">Bestseller</span>
+          <span class="dtag dtag-level">Intermediate</span>
+        </div>
+        <h1 class="detail-title">Complete UI/UX<br />Design Bootcamp</h1>
+        <p class="detail-sub">Master Figma, design systems, user research & prototyping. Go from idea to polished product used by real people.</p>
+        <div class="detail-meta-row">
+          <span>★★★★★ <strong>4.9</strong> (2,134 ratings)</span>
+          <span>👥 12,400 students</span>
+          <span>🕐 12 hours total</span>
+          <span>📅 Updated May 2025</span>
+        </div>
+        <div class="detail-instructor-row">
+          <div class="inst-avatar inst-1 lg"></div>
+          <div>
+            <div class="inst-name">Sarah Chen</div>
+            <div class="inst-title">Senior Product Designer @ Google</div>
+          </div>
+        </div>
+        <div class="detail-cta-row">
+          <button class="btn-primary large" onclick="enrollCourse()">Enroll Now — ₹1,499</button>
+          <button class="btn-outline large">Add to Wishlist ♡</button>
+        </div>
+      </div>
+      <div class="detail-hero-visual">
+        <div class="course-preview-card">
+          <div class="preview-thumb thumb-1"></div>
+          <div class="preview-body">
+            <div class="preview-play" onclick="togglePreview()">
+              <span id="play-icon">▶</span> <span id="play-text">Preview Course</span>
+            </div>
+            <div class="preview-includes">
+              <h4>This course includes:</h4>
+              <ul>
+                <li>✅ 12 hours on-demand video</li>
+                <li>✅ 24 downloadable resources</li>
+                <li>✅ Full lifetime access</li>
+                <li>✅ Certificate of completion</li>
+                <li>✅ Community Q&A</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="detail-tabs-wrap">
+      <div class="detail-tabs">
+        <button class="tab-btn active" data-tab="curriculum">Curriculum</button>
+        <button class="tab-btn" data-tab="overview">Overview</button>
+        <button class="tab-btn" data-tab="instructor">Instructor</button>
+        <button class="tab-btn" data-tab="reviews">Reviews</button>
+      </div>
+    </div>
+
+    <div class="detail-body">
+      <!-- Curriculum Tab -->
+      <div class="tab-content active" id="tab-curriculum">
+        <h2 class="tab-section-title">Course Curriculum</h2>
+        <p class="tab-meta">24 lessons · 12 hours · 6 sections</p>
+        <div class="curriculum">
+          <div class="cur-section">
+            <div class="cur-section-head" onclick="toggleSection(this)">
+              <span>Section 1: Design Fundamentals</span>
+              <span class="cur-meta">4 lessons · 2h 10m</span>
+              <span class="cur-toggle">▼</span>
+            </div>
+            <div class="cur-lessons open">
+              <div class="cur-lesson done"><span>▶ 1.1 What is UX Design?</span><span>18:30</span></div>
+              <div class="cur-lesson done"><span>▶ 1.2 Design Thinking Process</span><span>24:15</span></div>
+              <div class="cur-lesson done"><span>▶ 1.3 Visual Design Principles</span><span>31:00</span></div>
+              <div class="cur-lesson"><span>🔒 1.4 Color Theory</span><span>28:45</span></div>
+            </div>
+          </div>
+          <div class="cur-section">
+            <div class="cur-section-head" onclick="toggleSection(this)">
+              <span>Section 2: Figma Mastery</span>
+              <span class="cur-meta">5 lessons · 3h 20m</span>
+              <span class="cur-toggle">▶</span>
+            </div>
+            <div class="cur-lessons">
+              <div class="cur-lesson"><span>🔒 2.1 Figma Interface Tour</span><span>22:00</span></div>
+              <div class="cur-lesson"><span>🔒 2.2 Components & Variants</span><span>38:10</span></div>
+              <div class="cur-lesson"><span>🔒 2.3 Auto Layout</span><span>45:20</span></div>
+              <div class="cur-lesson"><span>🔒 2.4 Prototyping</span><span>52:00</span></div>
+              <div class="cur-lesson"><span>🔒 2.5 Design Systems</span><span>43:30</span></div>
+            </div>
+          </div>
+          <div class="cur-section">
+            <div class="cur-section-head" onclick="toggleSection(this)">
+              <span>Section 3: User Research</span>
+              <span class="cur-meta">4 lessons · 2h 05m</span>
+              <span class="cur-toggle">▶</span>
+            </div>
+            <div class="cur-lessons">
+              <div class="cur-lesson"><span>🔒 3.1 User Interviews</span><span>35:00</span></div>
+              <div class="cur-lesson"><span>🔒 3.2 Usability Testing</span><span>29:15</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overview Tab -->
+      <div class="tab-content" id="tab-overview">
+        <h2 class="tab-section-title">Course Overview</h2>
+        <div class="overview-grid">
+          <div>
+            <h3>What you'll learn</h3>
+            <ul class="learn-list">
+              <li>✓ Design beautiful, user-centred interfaces in Figma</li>
+              <li>✓ Conduct user research and synthesise insights</li>
+              <li>✓ Build and document scalable design systems</li>
+              <li>✓ Create interactive prototypes for testing</li>
+              <li>✓ Prepare a portfolio that gets you hired</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Requirements</h3>
+            <ul class="learn-list req">
+              <li>• No prior design experience needed</li>
+              <li>• A laptop with internet connection</li>
+              <li>• Figma free account (we walk you through setup)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instructor Tab -->
+      <div class="tab-content" id="tab-instructor">
+        <h2 class="tab-section-title">Your Instructor</h2>
+        <div class="instructor-bio">
+          <div class="inst-avatar inst-1" style="width:80px;height:80px;border-radius:50%;"></div>
+          <div>
+            <h3>Sarah Chen</h3>
+            <p class="inst-role-full">Senior Product Designer @ Google · 8 years experience</p>
+            <p>Sarah has shipped design systems for products used by 500M+ people. She specialises in accessibility-first design and mentors emerging designers globally. Her courses are known for their depth, clarity, and real-world applicability.</p>
+            <div class="inst-stats-row">
+              <span>★ 4.9 Instructor rating</span>
+              <span>👥 24,000 students</span>
+              <span>🎓 5 courses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reviews Tab -->
+      <div class="tab-content" id="tab-reviews">
+        <h2 class="tab-section-title">Student Reviews</h2>
+        <div class="rating-overview">
+          <div class="big-rating">4.9</div>
+          <div class="stars-big">★★★★★</div>
+          <div class="rating-bars">
+            <div class="rbar"><span>5★</span><div class="rbar-track"><div class="rbar-fill" style="width:88%"></div></div><span>88%</span></div>
+            <div class="rbar"><span>4★</span><div class="rbar-track"><div class="rbar-fill" style="width:8%"></div></div><span>8%</span></div>
+            <div class="rbar"><span>3★</span><div class="rbar-track"><div class="rbar-fill" style="width:3%"></div></div><span>3%</span></div>
+            <div class="rbar"><span>2★</span><div class="rbar-track"><div class="rbar-fill" style="width:1%"></div></div><span>1%</span></div>
+          </div>
+        </div>
+        <div class="reviews-list">
+          <div class="review-card">
+            <div class="rev-header"><div class="rev-av rev-av1"></div><div><strong>Riya Sharma</strong><div class="rev-stars">★★★★★</div></div><span class="rev-date">May 2025</span></div>
+            <p>Absolutely the best UI/UX course out there. Sarah explains everything with such clarity. I landed my first design job two months after finishing!</p>
+          </div>
+          <div class="review-card">
+            <div class="rev-header"><div class="rev-av rev-av2"></div><div><strong>Ankit Verma</strong><div class="rev-stars">★★★★★</div></div><span class="rev-date">Apr 2025</span></div>
+            <p>Phenomenal content. The Figma section alone is worth the price. Very practical and project-based approach throughout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><!-- end page-detail -->
+
+
+  <!-- ═══════════════════════════════ DASHBOARD ═══════════════════════════════ -->
+  <div id="page-dashboard" class="page">
+    <div class="dashboard-wrap">
+      <!-- Sidebar -->
+      <aside class="dash-sidebar">
+        <div class="dash-user">
+          <div class="dash-av"></div>
+          <div>
+            <div class="dash-name">Aditya Roy</div>
+            <div class="dash-email">aditya@email.com</div>
+          </div>
+        </div>
+        <nav class="dash-nav">
+          <a class="dash-link active" onclick="showDashTab('overview')">📊 Overview</a>
+          <a class="dash-link" onclick="showDashTab('my-courses')">📚 My Courses</a>
+          <a class="dash-link" onclick="showDashTab('certificates')">🏆 Certificates</a>
+          <a class="dash-link" onclick="showDashTab('progress')">📈 Progress</a>
+          <a class="dash-link" onclick="showPage('courses')">🔍 Browse Courses</a>
+          <a class="dash-link" style="color:var(--accent)">⚙ Settings</a>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+      <main class="dash-main">
+
+        <!-- Overview -->
+        <div class="dash-tab active" id="dtab-overview">
+          <div class="dash-header">
+            <h1>Good morning, <em>Aditya</em> ☀️</h1>
+            <p>You've studied <strong>3h 20m</strong> this week. Keep going!</p>
+          </div>
+          <div class="dash-stats">
+            <div class="dash-stat-card">
+              <div class="dsc-icon">📚</div>
+              <div class="dsc-num">3</div>
+              <div class="dsc-label">Active Courses</div>
+            </div>
+            <div class="dash-stat-card">
+              <div class="dsc-icon">✅</div>
+              <div class="dsc-num">12</div>
+              <div class="dsc-label">Lessons Done</div>
+            </div>
+            <div class="dash-stat-card">
+              <div class="dsc-icon">🏆</div>
+              <div class="dsc-num">1</div>
+              <div class="dsc-label">Certificate</div>
+            </div>
+            <div class="dash-stat-card">
+              <div class="dsc-icon">🔥</div>
+              <div class="dsc-num">7</div>
+              <div class="dsc-label">Day Streak</div>
+            </div>
+          </div>
+
+          <div class="dash-section-title">Continue Learning</div>
+          <div class="continue-cards">
+            <div class="continue-card">
+              <div class="cc-thumb thumb-1"></div>
+              <div class="cc-body">
+                <div class="cc-cat">UI/UX Design</div>
+                <div class="cc-name">Complete UI/UX Design Bootcamp</div>
+                <div class="cc-lesson">Next: 1.4 Color Theory</div>
+                <div class="progress-label"><span>Progress</span><span>68%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="width:68%"></div></div>
+              </div>
+              <button class="btn-primary" onclick="showPage('detail')">Resume</button>
+            </div>
+            <div class="continue-card">
+              <div class="cc-thumb thumb-2"></div>
+              <div class="cc-body">
+                <div class="cc-cat">Web Dev</div>
+                <div class="cc-name">Full-Stack React & Node.js</div>
+                <div class="cc-lesson">Next: React Hooks Deep Dive</div>
+                <div class="progress-label"><span>Progress</span><span>32%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="width:32%"></div></div>
+              </div>
+              <button class="btn-primary" onclick="showPage('detail')">Resume</button>
+            </div>
+          </div>
+
+          <div class="dash-section-title">Weekly Activity</div>
+          <div class="activity-chart">
+            <div class="chart-bars">
+              <div class="chart-col"><div class="chart-bar" style="height:40%"></div><span>Mon</span></div>
+              <div class="chart-col"><div class="chart-bar" style="height:75%"></div><span>Tue</span></div>
+              <div class="chart-col"><div class="chart-bar" style="height:55%"></div><span>Wed</span></div>
+              <div class="chart-col"><div class="chart-bar" style="height:90%"></div><span>Thu</span></div>
+              <div class="chart-col"><div class="chart-bar active" style="height:65%"></div><span>Fri</span></div>
+              <div class="chart-col"><div class="chart-bar" style="height:20%"></div><span>Sat</span></div>
+              <div class="chart-col"><div class="chart-bar" style="height:10%"></div><span>Sun</span></div>
+            </div>
+            <div class="chart-label">Minutes studied per day</div>
+          </div>
+        </div>
+
+        <!-- My Courses -->
+        <div class="dash-tab" id="dtab-my-courses">
+          <div class="dash-header"><h1>My <em>Courses</em></h1></div>
+          <div class="my-courses-list">
+            <div class="my-course-row" onclick="showPage('detail')">
+              <div class="mc-thumb thumb-1"></div>
+              <div class="mc-info">
+                <div class="mc-name">Complete UI/UX Design Bootcamp</div>
+                <div class="mc-instructor">Sarah Chen</div>
+                <div class="progress-bar sm"><div class="progress-fill" style="width:68%"></div></div>
+                <div class="mc-prog-label">68% complete</div>
+              </div>
+              <button class="btn-primary sm">Continue</button>
+            </div>
+            <div class="my-course-row" onclick="showPage('detail')">
+              <div class="mc-thumb thumb-2"></div>
+              <div class="mc-info">
+                <div class="mc-name">Full-Stack React & Node.js</div>
+                <div class="mc-instructor">Arjun Mehta</div>
+                <div class="progress-bar sm"><div class="progress-fill" style="width:32%"></div></div>
+                <div class="mc-prog-label">32% complete</div>
+              </div>
+              <button class="btn-primary sm">Continue</button>
+            </div>
+            <div class="my-course-row" onclick="showPage('detail')">
+              <div class="mc-thumb thumb-3"></div>
+              <div class="mc-info">
+                <div class="mc-name">Python for Data Science</div>
+                <div class="mc-instructor">Priya Nair</div>
+                <div class="progress-bar sm"><div class="progress-fill" style="width:100%"></div></div>
+                <div class="mc-prog-label" style="color:var(--accent)">✓ Completed!</div>
+              </div>
+              <button class="btn-ghost sm">Review</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certificates -->
+        <div class="dash-tab" id="dtab-certificates">
+          <div class="dash-header"><h1>My <em>Certificates</em></h1></div>
+          <div class="certs-grid">
+            <div class="cert-card">
+              <div class="cert-decoration"></div>
+              <div class="cert-logo">LearnFlow</div>
+              <div class="cert-text">This certifies that</div>
+              <div class="cert-name">Aditya Roy</div>
+              <div class="cert-text">has successfully completed</div>
+              <div class="cert-course">Python for Data Science</div>
+              <div class="cert-date">Issued: April 2025</div>
+              <button class="btn-primary sm" style="margin-top:1rem;">Download PDF</button>
+            </div>
+            <div class="cert-locked">
+              <div class="cert-lock-icon">🔒</div>
+              <div>Complete <strong>UI/UX Bootcamp</strong> to unlock your next certificate</div>
+              <button class="btn-outline sm" onclick="showPage('detail')">Continue Course</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress -->
+        <div class="dash-tab" id="dtab-progress">
+          <div class="dash-header"><h1>Learning <em>Progress</em></h1></div>
+          <div class="progress-section">
+            <div class="prog-course-card">
+              <div class="pcc-head">
+                <span class="pcc-name">UI/UX Design Bootcamp</span>
+                <span class="pcc-pct">68%</span>
+              </div>
+              <div class="progress-bar lg"><div class="progress-fill" style="width:68%"></div></div>
+              <div class="pcc-meta">16 of 24 lessons completed · Est. 4h remaining</div>
+            </div>
+            <div class="prog-course-card">
+              <div class="pcc-head">
+                <span class="pcc-name">Full-Stack React & Node.js</span>
+                <span class="pcc-pct">32%</span>
+              </div>
+              <div class="progress-bar lg"><div class="progress-fill" style="width:32%"></div></div>
+              <div class="pcc-meta">18 of 56 lessons completed · Est. 19h remaining</div>
+            </div>
+            <div class="prog-course-card done">
+              <div class="pcc-head">
+                <span class="pcc-name">Python for Data Science</span>
+                <span class="pcc-pct done">100% ✓</span>
+              </div>
+              <div class="progress-bar lg"><div class="progress-fill" style="width:100%"></div></div>
+              <div class="pcc-meta">38 of 38 lessons completed · Certificate earned!</div>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div><!-- end page-dashboard -->
+
+  <!-- Enroll Toast -->
+  <div class="toast" id="toast">🎉 You're enrolled! Redirecting to dashboard...</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
